@@ -1,6 +1,6 @@
 {
   "name": "@dloizides/validation-rules",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Field validation rules (limits, codes, validators) generated from DLoizides.Validation rules/validation-rules.json, so client and server check a field the same way.",
   "keywords": [
     "validation",
